@@ -17,7 +17,7 @@ As an IAM Software Developer at Unicon, I work with organizations on their ident
 
 **Current Role - Unicon (2023-Present)**
 
-- Supporting major institutions including Yale, Boston University, University of Toronto, University of Hawaii, UW-Madison, and West Chester University
+- Supporting major institutions including Yale, Purdue, UC Santa Cruz, Boston University, University of Toronto, University of Hawaii, UW-Madison, and West Chester University
 - Focus on Internet2 InCommon Trusted Access Platform ([Grouper](https://github.com/Internet2/grouper) and [midPoint](https://github.com/Evolveum/midpoint))
 - Consulting on IAM and IGA implementations from initial setup to complex troubleshooting
 
